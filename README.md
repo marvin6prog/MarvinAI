@@ -1,50 +1,120 @@
-# Welcome to your Expo app 👋
+# MarvinAI 🤖
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Projet d'intelligence artificielle personnel pour Nkou Tony Marvin.
 
-## Get started
+---
 
-1. Install dependencies
+## 🎯 Objectif
 
-   ```bash
-   npm install
-   ```
+Ce projet sert de laboratoire technique et académique pour explorer l'IA, le machine learning et les applications conversationnelles dans un contexte éducatif (Master 1 IABD - Keyce Informatique & IA).
 
-2. Start the app
+---
 
-   ```bash
-   npx expo start
-   ```
+## 💻 Technologies Utilisées
 
-In the output, you'll find options to open the app in a
+- **Python** — Principaux scripts et pipelines ML
+- **TensorFlow / PyTorch** — Modèles de deep learning
+- **LangChain** — Chaînes d'agents IA
+- **FastAPI / Flask** — API REST pour services IA
+- **Git** — Gestion de version et collaboration
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+---
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## 📁 Structure du projet
 
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```
+MarvinAI/
+├── README.md               # Ce fichier
+├── src/                    # Code sources Python
+│   ├── __init__.py
+│   ├── models/             # Modèles IA et pré-entraînements
+│   ├── agents/             # Agents conversationnels
+│   └── utils/              # Fonctions utilitaires
+├── notebooks/              # Jupyter notebooks d'expérimentation
+├── configs/                # Fichiers de configuration (YAML/TOML)
+├── data/                   # Dataset et fichiers de données
+├── tests/                  # Unit tests
+└── requirements.txt        # Dépendances Python
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-## Learn more
+## 🚀 Installation
 
-To learn more about developing your project with Expo, look at the following resources:
+```bash
+# Cloner le dépôt
+git clone https://github.com/marvin6prog/MarvinAI.git
+cd MarvinAI
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+# Installer les dépendances
+pip install -r requirements.txt
 
-## Join the community
+# Lancer
+python src/main.py
+```
 
-Join our community of developers creating universal apps.
+---
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## 🔬 Fonctionnalités Principales
+
+- [ ] Agents IA conversationnels autonomes
+- [ ] Modèles pré-entraînés pour NLP et analyse de texte
+- [ ] Pipelines d'exploration de données (data exploration)
+- [ ] Visualisation de graphes et métriques d'entraînement
+
+---
+
+## 📚 Modules actuels (Master 1 IABD)
+
+| Module | Description |
+|--------|-------------|
+| **Réseau & Génie Logiciel** | Architecture IA, réseaux neuronaux, déploiement |
+| **Big Data** | Traitement de grands volumes de données, pipelines ETL |
+| **IA Conversationale** | Agents autonomes, RAG, mémoire vectorielle |
+
+---
+
+## 📈 Progression du projet
+
+- ✅ Structure de base configurée
+- ⏳ Modèles pré-entraînés à importer/explore
+- ⏳ Agents conversationnels en cours de développement
+- ⏳ Documentation technique et exemples d'utilisation
+
+---
+
+## 🛠️ Outils de développement recommandés
+
+- **VS Code** — Éditeur avec extension Python
+- **Jupyter Notebook** — Pour les expérimentations ML
+- **Git** — Suivi des commits
+- **Docker** — Conteneurisation (optionnel)
+
+---
+
+## 📧 Support & Contributions
+
+Pour toute question, suggestion ou contribution :
+- 📬 [Issues sur GitHub](https://github.com/marvin6prog/MarvinAI/issues)
+- 💬 Discussions dans les PRs pull requests
+
+---
+
+## 🔗 Liens externes
+
+- [Profil GitHub](https://github.com/marvin6prog)
+- [Page personnelle Nkou Tony Marvin](https://nkou-tony-marvin.github.io/) (si applicable)
+
+---
+
+## 📜 Licence
+
+Ce projet est sous licence MIT — voir le fichier [LICENSE](./LICENSE) pour plus de détails.
+
+---
+
+> **Note** : Ce dépôt est en cours de développement et peut contenir des expérimentations non stabilisées.
+
+---
+
+*Créé par Nkou Tony Marvin — Avril 2026*
