@@ -1,120 +1,134 @@
-# MarvinAI 🤖
+# monia — Application Mobile Cross-Platform
 
-Projet d'intelligence artificielle personnel pour Nkou Tony Marvin.
+## Description
 
----
+Projet de développement d'une application mobile réactive utilisant React Native et Expo. Ce projet est conçu pour être déployé sur iOS, Android et Web avec un codebase unique.
 
-## 🎯 Objectif
+## Technologies principales
 
-Ce projet sert de laboratoire technique et académique pour explorer l'IA, le machine learning et les applications conversationnelles dans un contexte éducatif (Master 1 IABD - Keyce Informatique & IA).
+### Framework
+- **React Native** 0.81.5 — Développement natif hybride
+- **Expo SDK** ~54.0.33 — Configuration et gestion de l'application
+- **TypeScript** ~5.9.2 — Typage statique pour la robustesse du code
 
----
+### Navigation et routage
+- **@react-navigation/native** ^7.1.8 — Navigation bas-niveau
+- **expo-router** ~6.0.23 — Routage basé sur des fichiers
+- **@react-navigation/bottom-tabs** ^7.4.0 — Navigation par onglets
 
-## 💻 Technologies Utilisées
+### Fonctionnalités natives intégrées
+- **expo-image** — Affichage d'images
+- **expo-haptics** — Feedback haptique (vibrations)
+- **expo-font** — Chargement de polices personnalisées
+- **expo-status-bar** — Gestion du status bar
+- **expo-system-ui** — Interface système
 
-- **Python** — Principaux scripts et pipelines ML
-- **TensorFlow / PyTorch** — Modèles de deep learning
-- **LangChain** — Chaînes d'agents IA
-- **FastAPI / Flask** — API REST pour services IA
-- **Git** — Gestion de version et collaboration
+### Développement et linting
+- **ESLint** ^9.25.0 — Vérification qualité du code
+- **react-native-safe-area-context** — Gestion des zones de sécurité
 
----
-
-## 📁 Structure du projet
-
-```
-MarvinAI/
-├── README.md               # Ce fichier
-├── src/                    # Code sources Python
-│   ├── __init__.py
-│   ├── models/             # Modèles IA et pré-entraînements
-│   ├── agents/             # Agents conversationnels
-│   └── utils/              # Fonctions utilitaires
-├── notebooks/              # Jupyter notebooks d'expérimentation
-├── configs/                # Fichiers de configuration (YAML/TOML)
-├── data/                   # Dataset et fichiers de données
-├── tests/                  # Unit tests
-└── requirements.txt        # Dépendances Python
-```
-
----
-
-## 🚀 Installation
+## Scripts disponibles
 
 ```bash
-# Cloner le dépôt
-git clone https://github.com/marvin6prog/MarvinAI.git
-cd MarvinAI
+# Démarrage
+npm start        # Lancement du développement local
+npm run web      # Compilation pour plateforme Web
+npm run android  # Lancement sur Android
+npm run ios      # Lancement sur iOS
 
-# Installer les dépendances
-pip install -r requirements.txt
+# Qualité du code
+npm run lint     # Analyse statique du code
 
-# Lancer
-python src/main.py
+# Réinitialisation du projet
+npm run reset-project   # Remise à zéro complète
 ```
 
+## Structure du projet
+
+```
+monia/
+├── app.json              # Configuration de l'application Expo
+├── package.json          # Dépendances et scripts Node.js
+├── tsconfig.json         # Configuration TypeScript
+├── .gitignore            # Fichiers à ignorer par Git
+├── app/                  # Routes principales (expo-router)
+│   ├── _layout.tsx
+│   ├── index.tsx
+│   └── ...
+├── assets/               # Images, polices, ressources multimédia
+├── components/           # Composants React Native réutilisables
+├── constants/            # Constantes globales (API keys, couleurs, etc.)
+├── hooks/                # Custom hooks React/React Native
+└── scripts/              # Scripts de développement/utilitaires
+```
+
+## Installation
+
+### Prérequis
+- Node.js 18+
+- npm ou yarn
+- Expo CLI installé globalement (npm install -g expo-cli)
+
+### Initialisation
+
+```bash
+# Cloner et installer les dépendances
+git clone <URL_DU_REPO>
+cd monia
+npm install
+
+# Démarrer le projet local
+npm start
+```
+
+### Lancement sur différentes plateformes
+
+```bash
+npm run android   # Android (emulator ou appareil physique via QR)
+npm run ios       # iOS (simulator ou appareil physique via QR)
+npm run web       # Web (localhost pour développement)
+```
+
+## Architecture
+
+L'application utilise expo-router pour une navigation déclarative basée sur des fichiers. Chaque fichier dans le dossier app/ correspond à une route accessible.
+
+### Configuration de l'application
+
+La configuration complète est définie dans app.json :
+- Nom et logo de l'application
+- Plates-formes cibles (iOS, Android, Web)
+- Permissions du système (caméra, localisation, etc.)
+- Identifiants package et versioning
+
+## Développement
+
+### Workflow recommandé
+
+1. **Setup initial** — npm install
+2. **Lancement local** — npm start puis scan QR code avec Expo Go
+3. **Ajout d'une nouvelle route** — Créer app/your-new-screen.tsx
+4. **Développement composants** — Dans components/
+5. **Tests de qualité** — npm run lint
+
+### Points clés du développement
+
+- Tous les fichiers .tsx dans app/ sont des routes automatiques
+- Les composants dans components/ doivent être exportés depuis index.ts pour l'autocomplétion
+- Les hooks personnalisés vont dans hooks/
+- Les constantes globales (API keys, couleurs) dans constants/
+
+## Liens utiles
+
+- [Documentation Expo](https://docs.expo.dev/)
+- [React Native Documentation](https://reactnative.dev/docs/getting-started)
+- [TypeScript Handbook](https://www.typescriptlang.org/docs/home.html)
+- [Expo Router Guide](https://expo.github.io/router/)
+
+## Licence
+
+Ce projet est sous licence MIT.
+
 ---
 
-## 🔬 Fonctionnalités Principales
-
-- [ ] Agents IA conversationnels autonomes
-- [ ] Modèles pré-entraînés pour NLP et analyse de texte
-- [ ] Pipelines d'exploration de données (data exploration)
-- [ ] Visualisation de graphes et métriques d'entraînement
-
----
-
-## 📚 Modules actuels (Master 1 IABD)
-
-| Module | Description |
-|--------|-------------|
-| **Réseau & Génie Logiciel** | Architecture IA, réseaux neuronaux, déploiement |
-| **Big Data** | Traitement de grands volumes de données, pipelines ETL |
-| **IA Conversationale** | Agents autonomes, RAG, mémoire vectorielle |
-
----
-
-## 📈 Progression du projet
-
-- ✅ Structure de base configurée
-- ⏳ Modèles pré-entraînés à importer/explore
-- ⏳ Agents conversationnels en cours de développement
-- ⏳ Documentation technique et exemples d'utilisation
-
----
-
-## 🛠️ Outils de développement recommandés
-
-- **VS Code** — Éditeur avec extension Python
-- **Jupyter Notebook** — Pour les expérimentations ML
-- **Git** — Suivi des commits
-- **Docker** — Conteneurisation (optionnel)
-
----
-
-## 📧 Support & Contributions
-
-Pour toute question, suggestion ou contribution :
-- 📬 [Issues sur GitHub](https://github.com/marvin6prog/MarvinAI/issues)
-- 💬 Discussions dans les PRs pull requests
-
----
-
-## 🔗 Liens externes
-
-- [Profil GitHub](https://github.com/marvin6prog)
-- [Page personnelle Nkou Tony Marvin](https://nkou-tony-marvin.github.io/) (si applicable)
-
----
-
-## 📜 Licence
-
-Ce projet est sous licence MIT — voir le fichier [LICENSE](./LICENSE) pour plus de détails.
-
----
-
-> **Note** : Ce dépôt est en cours de développement et peut contenir des expérimentations non stabilisées.
-
----
-
-*Créé par Nkou Tony Marvin — Avril 2026*
+Développé par Nkou Tony Marvin — Décembre 2026
